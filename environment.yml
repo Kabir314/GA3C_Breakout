@@ -1,0 +1,19 @@
+name: project3a3c
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - tqdm
+  - pytorch=2.4
+  - pip
+  - pip:
+      - opencv-python-headless
+      - gymnasium[atari]
+      - autorom[accept-rom-license]
+      - "ray[rllib]"
+      - ipywidgets
